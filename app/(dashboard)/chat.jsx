@@ -13,6 +13,8 @@ import {
 } from "react-native";
 import { sendMessageToChatbot } from "../../lib/appwrite";
 
+// Chat screen,  calls "sendMessageToChatbot"  from Appwrite to call openAPI for chat support
+
 export default function ChatScreen() {
   const [messages, setMessages] = useState([]);
   const [input, setInput] = useState("");

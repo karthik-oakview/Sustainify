@@ -1,6 +1,6 @@
 import { Stack } from "expo-router";
 import CO2Scanner from "./CO2Scanner";
-
+// Tabs screen stack
 export default function Layout() {
   return (
     <Stack>

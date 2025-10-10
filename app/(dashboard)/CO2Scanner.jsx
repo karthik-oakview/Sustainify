@@ -3,6 +3,9 @@ import React, { useState } from "react";
 import { StyleSheet, Text, View, Button, ActivityIndicator, ScrollView } from "react-native";
 import { CameraView, useCameraPermissions } from "expo-camera";
 
+// Screen to scan bar code and show CO2 emission and alternate
+
+
 const lowCO2Alternatives = {
   // Beverages
   "coca-cola": [

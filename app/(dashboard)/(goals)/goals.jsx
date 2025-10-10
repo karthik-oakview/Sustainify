@@ -13,7 +13,8 @@ import ThemedCard from '../../../components/ThemedCard'
 
 import { useRouter } from 'expo-router'
 
-
+// This screen shows the list of goals of the user with goal status
+// User can click on each goal to view and edit more details about the goal
 const Goals = () => {
 
   console.log('in Goals.jsx')
@@ -29,6 +30,7 @@ const Goals = () => {
       fetchGoals(); // Refresh goals whenever screen is focused
     }, [])
   );
+  // image shown on the screen by category for each goal displayed
  const categoryIcons = {
   Food: require("../../../assets/img/food.png"),
   Transportation: require("../../../assets/img/transport.png"),

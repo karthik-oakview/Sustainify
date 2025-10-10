@@ -10,7 +10,8 @@ import ThemedButton from '../../components/ThemedButton'
 import ThemedTextInput from '../../components/ThemedTextInput'
 import { useUser } from '../../hooks/useUser'
 
-
+//login screen, redirect to sign up if user has no account
+  
 const Login = () => {
    const [email,setEmail] = useState('')
    const [password,setPassword] = useState('')

@@ -7,6 +7,8 @@ import ThemedLogo from '../components/ThemedLogo'
 import Spacer from '../components/Spacer'
 import ThemedText from '../components/ThemedText'
 
+//Home screen,   landing screen for the app before login
+
 const Home = () => {
   //console.log("home 1")
   return (

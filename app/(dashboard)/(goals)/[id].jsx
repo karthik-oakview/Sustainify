@@ -13,6 +13,8 @@ const statusOptions = [
   { label: 'Skipped ⏭', value: 'Skipped' },
    { label: 'Deleted ⛔', value: 'delete' },
 ];
+// This screen is landed when user clicks on specific goal to view and update the details
+// this screen updates the goal details in Appwrite DB
 
 const GoalDetails = () => {
   const router = useRouter();

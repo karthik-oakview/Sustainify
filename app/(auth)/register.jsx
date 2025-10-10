@@ -11,6 +11,7 @@ import ThemedButton from '../../components/ThemedButton'
 import ThemedTextInput from '../../components/ThemedTextInput'
 import { Colors } from '../../constants/Colors'
 
+//register screen,  redirect to login if user already exists
 const Register = () => {
 
   const [email,setEmail] = useState('')

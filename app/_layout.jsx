@@ -8,6 +8,7 @@ import { UserProvider } from '../contexts/UserContext'
 import { GoalsProvider } from '../contexts/GoalsContext'
 import { TipsProvider } from '../contexts/TipsContext'
 
+// Root layout 
 const Rootlayout = () => {
   
     const colorScheme = useColorScheme()

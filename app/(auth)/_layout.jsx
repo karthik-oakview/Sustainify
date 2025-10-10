@@ -3,6 +3,7 @@ import { StatusBar } from "react-native"
 import { useUser } from "../../hooks/useUser"
 import GuestOnly from "../../components/auth/GuestOnly"
 
+//AuthLayout
 export default function AuthLayout() {
 
   const {user}  = useUser()
