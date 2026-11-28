@@ -23,6 +23,9 @@ Sustainify combines sustainability education, goal management, AI-assisted guida
 | :---: | :---: | :---: | :---: |
 | ![Dashboard](screenshots/dashboard.png) | ![Goals](screenshots/goals.png) | ![EcoBot](screenshots/ecobot.png) | ![EcoScan](screenshots/ecoscan.png) |
 
+## System Architecture
+
+![System Architecture](docs/system-architecture.svg)
 
 ## Demo Video
 
