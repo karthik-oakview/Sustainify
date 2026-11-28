@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="diagram-title diagram-description">
+  <title id="diagram-title">Sustainify system architecture</title>
+  <desc id="diagram-description">The React Native and Expo mobile app connects user accounts to Appwrite Authentication, dashboard and goals to the Appwrite Database, EcoBot to Appwrite Cloud Functions and the OpenAI API, and EcoScan directly to Open Food Facts for product and available environmental impact data.</desc>
+  <defs>
+    <marker id="arrow-blue" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#3975c6"/></marker>
+    <marker id="arrow-teal" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#248b78"/></marker>
+    <marker id="arrow-rose" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#bd6683"/></marker>
+    <style>
+      text { font-family:"DM Sans",Arial,sans-serif;fill:#183b60; }
+      .group-label { font-size:28px;font-weight:700; }
+      .node-title { font-size:23px;font-weight:700; }
+      .node-copy { font-size:18px;font-weight:500;fill:#405a72; }
+      .feature-title { font-size:20px;font-weight:700; }
+      .edge-label { font-size:17px;font-weight:600;fill:#35536d; }
+      .edge { fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round; }
+      .mobile-group { fill:#edf4ff;stroke:#9bb8e4;stroke-width:2; }
+      .backend-group { fill:#edf8f5;stroke:#9bcdbc;stroke-width:2; }
+      .api-group { fill:#fff3f6;stroke:#e0adc0;stroke-width:2; }
+      .mobile-card,.backend-card,.api-card { fill:#fff;stroke-width:2; }
+      .mobile-card { stroke:#9bb8e4; }
+      .backend-card { stroke:#9bcdbc; }
+      .api-card { stroke:#e0adc0; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="900" rx="24" fill="#fff"/>
+  <text class="group-label" x="155" y="78" text-anchor="middle">Mobile Application</text>
+  <text class="group-label" x="580" y="78" text-anchor="middle">Appwrite Backend</text>
+  <text class="group-label" x="1035" y="78" text-anchor="middle">External APIs</text>
+
+  <rect class="mobile-group" x="30" y="105" width="250" height="700" rx="20"/>
+  <rect class="backend-group" x="360" y="105" width="440" height="700" rx="20"/>
+  <rect class="api-group" x="900" y="105" width="270" height="700" rx="20"/>
+
+  <!-- Bidirectional app-to-backend connections -->
+  <path class="edge" d="M260 300H400" stroke="#3975c6" marker-start="url(#arrow-blue)" marker-end="url(#arrow-blue)"/>
+  <path class="edge" d="M260 415H400" stroke="#3975c6" marker-start="url(#arrow-blue)" marker-end="url(#arrow-blue)"/>
+  <path class="edge" d="M260 530H400" stroke="#3975c6" marker-start="url(#arrow-blue)" marker-end="url(#arrow-blue)"/>
+  <path class="edge" d="M720 530H930" stroke="#248b78" marker-start="url(#arrow-teal)" marker-end="url(#arrow-teal)"/>
+  <path class="edge" d="M260 645H300V850H880V700H930" stroke="#bd6683" marker-start="url(#arrow-rose)" marker-end="url(#arrow-rose)"/>
+
+  <!-- Mobile application and its four feature blocks -->
+  <text class="node-title" x="155" y="151" text-anchor="middle">Sustainify</text>
+  <text class="node-title" x="155" y="181" text-anchor="middle">React Native · Expo</text>
+  <text class="node-copy" x="155" y="208" text-anchor="middle">Expo Router</text>
+  <rect class="mobile-card" x="50" y="270" width="210" height="60" rx="12"/>
+  <text class="feature-title" x="155" y="307" text-anchor="middle">User Accounts</text>
+  <rect class="mobile-card" x="50" y="385" width="210" height="60" rx="12"/>
+  <text class="feature-title" x="155" y="422" text-anchor="middle">Dashboard and Goals</text>
+  <rect class="mobile-card" x="50" y="500" width="210" height="60" rx="12"/>
+  <text class="feature-title" x="155" y="537" text-anchor="middle">EcoBot</text>
+  <rect class="mobile-card" x="50" y="615" width="210" height="60" rx="12"/>
+  <text class="feature-title" x="155" y="652" text-anchor="middle">EcoScan</text>
+
+  <!-- Appwrite services -->
+  <rect class="backend-card" x="400" y="260" width="360" height="80" rx="14"/>
+  <text class="node-title" x="580" y="292" text-anchor="middle">Authentication</text>
+  <text class="node-copy" x="580" y="322" text-anchor="middle">Appwrite user accounts</text>
+
+  <rect class="backend-card" x="400" y="365" width="360" height="100" rx="14"/>
+  <text class="node-title" x="580" y="401" text-anchor="middle">Database</text>
+  <text class="node-copy" x="580" y="433" text-anchor="middle">Goals · categories · goal statuses</text>
+  <text class="node-copy" x="580" y="456" text-anchor="middle">Daily tips · real-time synchronization</text>
+
+  <rect class="backend-card" x="400" y="490" width="320" height="80" rx="14"/>
+  <text class="node-title" x="580" y="522" text-anchor="middle">Cloud Functions</text>
+  <text class="node-copy" x="580" y="552" text-anchor="middle">Chatbot request and response handling</text>
+
+  <!-- External APIs -->
+  <rect class="api-card" x="930" y="480" width="215" height="100" rx="14"/>
+  <text class="node-title" x="1037.5" y="510" text-anchor="middle">OpenAI API</text>
+  <text class="node-copy" x="1037.5" y="545" text-anchor="middle">AI-powered</text>
+  <text class="node-copy" x="1037.5" y="568" text-anchor="middle">sustainability guidance</text>
+
+  <rect class="api-card" x="930" y="620" width="215" height="160" rx="14"/>
+  <text class="node-title" x="1037.5" y="650" text-anchor="middle">Open Food Facts</text>
+  <text class="node-title" x="1037.5" y="674" text-anchor="middle">API</text>
+  <text class="node-copy" x="1037.5" y="708" text-anchor="middle">Product information</text>
+  <text class="node-copy" x="1037.5" y="732" text-anchor="middle">Environmental impact</text>
+  <text class="node-copy" x="1037.5" y="754" text-anchor="middle">when available</text>
+
+  <!-- Labels are offset above the connectors -->
+  <text class="edge-label" x="330" y="281" text-anchor="middle">Account access</text>
+  <text class="edge-label" x="330" y="396" text-anchor="middle">Goals and tips</text>
+  <text class="edge-label" x="330" y="511" text-anchor="middle">Chatbot exchange</text>
+  <text class="edge-label" x="840" y="470" text-anchor="middle">AI request ↔ response</text>
+  <text class="edge-label" x="590" y="830" text-anchor="middle">Barcode lookup · product data</text>
+</svg>
